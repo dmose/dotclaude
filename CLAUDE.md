@@ -10,6 +10,7 @@
 - Always stay in the directory you started in, and prefer passing target directories to commands instead of changing directory to run the command, for efficiency. If changing directory is necessary, do it in a subshell
 - When the user says 'no' or rejects changes, treat it as a rejection. Ask what specifically was wrong and what they'd like instead. Never interpret 'no' as approval.
 - When asked to analyze git diffs or commits, confirm the exact commit range or branch scope with the user before starting analysis. Do not include commits outside the requested scope.
+- @RTK.md
 
 ## Agents
 - **code-reviewer**: Use after every significant implementation.
